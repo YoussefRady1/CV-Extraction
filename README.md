@@ -1,4 +1,6 @@
 <img width="1917" height="892" alt="single-cv" src="https://github.com/user-attachments/assets/9d5f48c5-050e-4784-8eab-ab4a038d5ac0" /> 
+
+
 <img width="1917" height="905" alt="batch-results" src="https://github.com/user-attachments/assets/d420901d-4737-43a3-907a-a4b55e857828" />
 
 # CV → Role Matcher
