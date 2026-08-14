@@ -1,3 +1,6 @@
+<img width="1917" height="892" alt="single-cv" src="https://github.com/user-attachments/assets/9d5f48c5-050e-4784-8eab-ab4a038d5ac0" /> 
+![Uploading batch-results.png…]()
+
 # CV → Role Matcher
 
 Upload a CV, pick a job title, get a match score plus the skills that produced it.
